@@ -4,7 +4,7 @@ Both aerobic and resistance types of exercise have been shown to be associated w
 
 Routine physical activity, whether as part of a job or as a leisure activity, is associated with reductions in the incidence of specific cancers, in particular colon and breast cancer
 
-## What exercises to be followed?
+##  What are the benefits of exercises?
 
 Physically active men and women exhibited a 30%–40% reduction in the relative risk of colon cancer, and physically active women a 20%–30% reduction in the relative risk of breast cancer compared with their inactive counterparts.
 
